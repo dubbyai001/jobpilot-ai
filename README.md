@@ -1,27 +1,20 @@
-# JobPilot AI
+<div align="center">
+<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
+</div>
 
-A Streamlit prototype for AI-assisted job discovery, matching, truthful CV/cover-letter drafting, and application tracking.
+# Run and deploy your AI Studio app
 
-## Run locally
-```bash
-pip install -r requirements.txt
-streamlit run app.py
-```
+This contains everything you need to run your app locally.
 
-## Enable Gemini
-Set `GOOGLE_API_KEY` as an environment variable, or add this to `.streamlit/secrets.toml`:
-```toml
-GOOGLE_API_KEY = "your-api-key"
-```
-Never commit API keys or secrets to GitHub.
+View your app in AI Studio: https://ai.studio/apps/3b17a6df-120b-49ed-8d94-048adf057dea
 
-## Deploy
-1. Create a GitHub repository named `jobpilot-ai`.
-2. Upload `app.py`, `requirements.txt`, and `README.md`.
-3. In Streamlit Community Cloud, create an app from that repository.
-4. Set the main file path to `app.py`.
-5. Add `GOOGLE_API_KEY` under the app's Secrets settings if you want live Gemini generation.
-6. Deploy and test the public URL.
+## Run Locally
 
-## Important
-The included vacancies are illustrative demo data, not live job openings. The matching fallback is explicitly labelled as keyword-based. The app does not submit job applications automatically.
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
+3. Run the app:
+   `npm run dev`

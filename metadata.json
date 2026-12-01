@@ -1,0 +1,6 @@
+{
+  "name": "JobPilot AI",
+  "description": "A human-centred recruitment and career management platform for discovering opportunities, assessing vacancy suitability, preparing truthful CVs and cover letters, and tracking applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
